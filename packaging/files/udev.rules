@@ -1,0 +1,2 @@
+# PipeWire zeigt schon „MONK Interface“; die ALSA-Karte nicht doppelt anbieten.
+SUBSYSTEM=="sound", KERNEL=="card*", ATTR{id}=="MONK", ENV{ACP_IGNORE}="1"

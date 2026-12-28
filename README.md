@@ -25,12 +25,13 @@ Entfernen: `sudo apt purge monk-interface`
 
 1. MONK Interface öffnen.
 2. audioMONASTRY im Browser **auf demselben Rechner** öffnen (Chrome oder Chromium).
-3. spatialMONK einschalten, eine Klangquelle im Raum einmal bewegen und Musik starten.
-4. Ganz unten bei „Dein Monitor“ **MONK Interface** anhaken.
+3. **Einstellungen** öffnen (Zahnrad) und bei **Ausgabe (Soundkarte)** „MONK Interface“ wählen. Der Eintrag erscheint nach wenigen Sekunden, solange MONK Interface läuft.
+4. Musik starten. Das Fenster von MONK Interface zeigt, welcher Lautsprecher gerade spielt.
+5. Zum Verteilen im Raum spatialMONK einschalten, eine Quelle auf **ON** stellen und bewegen. Ohne spatialMONK kommt alles aus dem vorderen Lautsprecher.
+
+Zu hören ist der Ton weiter über Kopfhörer oder Boxen wie bisher.
 
 audioMONASTRY bestimmt Kanalzahl, Abtastrate und Raum, die Karte stellt sich darauf ein. Fragt der Browser nach Zugriff auf Geräte im lokalen Netzwerk, bitte erlauben. Läuft audioMONASTRY unter einer anderen Adresse als `audiomonastry.de` oder `localhost`, fragt MONK Interface einmal nach.
-
-Ist beim Server eine erzwungene Inhaltsrichtlinie (CSP) aktiv, muss dort `ws://127.0.0.1:47040` in `CSP_ALLOWED_HOSTS` stehen.
 
 ## Mit anderen Programmen benutzen
 

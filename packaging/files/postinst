@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    udevadm control --reload 2>/dev/null || true
+    # Ohne snd-aloop läuft alles außer der zusätzlichen ALSA-Karte.
+    modprobe snd-aloop 2>/dev/null || echo "Hinweis: ALSA-Karte MONK erst nach einem Neustart verfügbar."
+fi

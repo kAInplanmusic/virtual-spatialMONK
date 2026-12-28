@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MONK Interface
+Comment=Virtuelle Soundkarte mit 12, 16, 24 oder 32 Ausgängen
+Exec=monk-interface
+Icon=monk-interface
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupWMClass=monk-interface
